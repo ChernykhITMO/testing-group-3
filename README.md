@@ -4,7 +4,7 @@
 
 ## Вклад участников
 
-### Черных арсений ([ChernykhITMO](https://github.com/ChernykhITMO))
+### Черных Арсений ([ChernykhITMO](https://github.com/ChernykhITMO))
 
 Написал [автотест JS-TC-01](tests/login-form.spec.js). он открывает магазин от лица гостя, закрывает приветственное окно и заходит в Account -> Login
 
